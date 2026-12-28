@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-27T15:15:12.931492+00:00",
+  "scraped_at": "2026-12-28T05:49:16.190050+00:00",
   "meta": {
     "max_age_days": 7,
     "category_count": 7,
@@ -13,147 +13,147 @@
       "regions": [
         {
           "region": "佛山",
-          "buy_price": 17266,
-          "sell_price": 17978,
-          "raw_avg_price": 17800,
+          "buy_price": 17218,
+          "sell_price": 17928,
+          "raw_avg_price": 17750,
           "sample_count": 25,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "山东",
-          "buy_price": 15326,
-          "sell_price": 15958,
-          "raw_avg_price": 15800,
-          "sample_count": 8,
-          "date": "2026-12-24"
-        },
-        {
-          "region": "上海",
-          "buy_price": 19376,
-          "sell_price": 20175,
-          "raw_avg_price": 19975,
-          "sample_count": 6,
-          "date": "2026-12-24"
-        },
-        {
-          "region": "四川",
-          "buy_price": 14234,
-          "sell_price": 14822,
-          "raw_avg_price": 14675,
-          "sample_count": 6,
-          "date": "2026-12-24"
-        },
-        {
-          "region": "山东临沂",
-          "buy_price": 13434,
-          "sell_price": 13988,
-          "raw_avg_price": 13850,
-          "sample_count": 6,
-          "date": "2026-12-24"
-        },
-        {
-          "region": "重庆",
-          "buy_price": 14890,
-          "sell_price": 15504,
-          "raw_avg_price": 15350,
-          "sample_count": 5,
-          "date": "2026-12-24"
-        },
-        {
-          "region": "山东济南",
-          "buy_price": 14089,
-          "sell_price": 14670,
-          "raw_avg_price": 14525,
-          "sample_count": 4,
-          "date": "2026-12-24"
-        },
-        {
-          "region": "江苏",
-          "buy_price": 14332,
-          "sell_price": 14922,
-          "raw_avg_price": 14775,
-          "sample_count": 4,
-          "date": "2026-12-24"
-        },
-        {
-          "region": "河北保定",
           "buy_price": 15229,
           "sell_price": 15857,
           "raw_avg_price": 15700,
+          "sample_count": 8,
+          "date": "2026-12-27"
+        },
+        {
+          "region": "上海",
+          "buy_price": 19250,
+          "sell_price": 20044,
+          "raw_avg_price": 19845,
+          "sample_count": 6,
+          "date": "2026-12-27"
+        },
+        {
+          "region": "四川",
+          "buy_price": 14138,
+          "sell_price": 14721,
+          "raw_avg_price": 14575,
+          "sample_count": 6,
+          "date": "2026-12-27"
+        },
+        {
+          "region": "山东临沂",
+          "buy_price": 13338,
+          "sell_price": 13888,
+          "raw_avg_price": 13750,
+          "sample_count": 6,
+          "date": "2026-12-27"
+        },
+        {
+          "region": "重庆",
+          "buy_price": 14792,
+          "sell_price": 15402,
+          "raw_avg_price": 15250,
+          "sample_count": 5,
+          "date": "2026-12-27"
+        },
+        {
+          "region": "山东济南",
+          "buy_price": 13992,
+          "sell_price": 14570,
+          "raw_avg_price": 14425,
           "sample_count": 4,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
+        },
+        {
+          "region": "江苏",
+          "buy_price": 14235,
+          "sell_price": 14822,
+          "raw_avg_price": 14675,
+          "sample_count": 4,
+          "date": "2026-12-27"
+        },
+        {
+          "region": "河北保定",
+          "buy_price": 15132,
+          "sell_price": 15756,
+          "raw_avg_price": 15600,
+          "sample_count": 4,
+          "date": "2026-12-27"
         },
         {
           "region": "河南",
-          "buy_price": 14162,
-          "sell_price": 14746,
-          "raw_avg_price": 14600,
+          "buy_price": 14065,
+          "sell_price": 14645,
+          "raw_avg_price": 14500,
           "sample_count": 4,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "湖北",
-          "buy_price": 14162,
-          "sell_price": 14746,
-          "raw_avg_price": 14600,
+          "buy_price": 14065,
+          "sell_price": 14645,
+          "raw_avg_price": 14500,
           "sample_count": 4,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "云南",
-          "buy_price": 13920,
-          "sell_price": 14494,
-          "raw_avg_price": 14350,
+          "buy_price": 13822,
+          "sell_price": 14392,
+          "raw_avg_price": 14250,
           "sample_count": 3,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "广东清远",
-          "buy_price": 13532,
-          "sell_price": 14090,
-          "raw_avg_price": 13950,
+          "buy_price": 13386,
+          "sell_price": 13938,
+          "raw_avg_price": 13800,
           "sample_count": 3,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "河北",
-          "buy_price": 14162,
-          "sell_price": 14746,
-          "raw_avg_price": 14600,
+          "buy_price": 14065,
+          "sell_price": 14645,
+          "raw_avg_price": 14500,
           "sample_count": 3,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "贵州",
-          "buy_price": 13871,
-          "sell_price": 14443,
-          "raw_avg_price": 14300,
+          "buy_price": 13774,
+          "sell_price": 14342,
+          "raw_avg_price": 14200,
           "sample_count": 3,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "江西",
-          "buy_price": 13750,
-          "sell_price": 14316,
-          "raw_avg_price": 14175,
+          "buy_price": 13653,
+          "sell_price": 14216,
+          "raw_avg_price": 14075,
           "sample_count": 2,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "天津",
-          "buy_price": 13628,
-          "sell_price": 14190,
-          "raw_avg_price": 14050,
+          "buy_price": 13483,
+          "sell_price": 14039,
+          "raw_avg_price": 13900,
           "sample_count": 1,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "山西",
-          "buy_price": 17673,
-          "sell_price": 18402,
-          "raw_avg_price": 18220,
+          "buy_price": 17518,
+          "sell_price": 18241,
+          "raw_avg_price": 18060,
           "sample_count": 1,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         }
       ]
     },
@@ -162,211 +162,211 @@
       "regions": [
         {
           "region": "佛山",
-          "buy_price": 76048,
-          "sell_price": 79184,
-          "raw_avg_price": 78400,
+          "buy_price": 76630,
+          "sell_price": 79790,
+          "raw_avg_price": 79000,
           "sample_count": 35,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "上海",
-          "buy_price": 72556,
-          "sell_price": 75548,
-          "raw_avg_price": 74800,
+          "buy_price": 73817,
+          "sell_price": 76861,
+          "raw_avg_price": 76100,
           "sample_count": 14,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "山东临沂",
-          "buy_price": 63898,
-          "sell_price": 66534,
-          "raw_avg_price": 65875,
+          "buy_price": 65135,
+          "sell_price": 67821,
+          "raw_avg_price": 67150,
           "sample_count": 10,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "广东清远",
-          "buy_price": 77478,
-          "sell_price": 80674,
-          "raw_avg_price": 79875,
+          "buy_price": 78060,
+          "sell_price": 81280,
+          "raw_avg_price": 80475,
           "sample_count": 10,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "云南",
-          "buy_price": 80268,
-          "sell_price": 83578,
-          "raw_avg_price": 82750,
+          "buy_price": 82014,
+          "sell_price": 85396,
+          "raw_avg_price": 84550,
           "sample_count": 9,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "天津",
-          "buy_price": 76678,
-          "sell_price": 79840,
-          "raw_avg_price": 79050,
+          "buy_price": 77940,
+          "sell_price": 81154,
+          "raw_avg_price": 80350,
           "sample_count": 7,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "内蒙古",
-          "buy_price": 77285,
-          "sell_price": 80472,
-          "raw_avg_price": 79675,
+          "buy_price": 78958,
+          "sell_price": 82214,
+          "raw_avg_price": 81400,
           "sample_count": 6,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "四川",
-          "buy_price": 77260,
-          "sell_price": 80446,
-          "raw_avg_price": 79650,
+          "buy_price": 78934,
+          "sell_price": 82189,
+          "raw_avg_price": 81375,
           "sample_count": 6,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "四川成都",
-          "buy_price": 76291,
-          "sell_price": 79437,
-          "raw_avg_price": 78650,
+          "buy_price": 77964,
+          "sell_price": 81178,
+          "raw_avg_price": 80375,
           "sample_count": 6,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "山东济南",
-          "buy_price": 75369,
-          "sell_price": 78477,
-          "raw_avg_price": 77700,
+          "buy_price": 76994,
+          "sell_price": 80168,
+          "raw_avg_price": 79375,
           "sample_count": 6,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "河北保定",
-          "buy_price": 65281,
-          "sell_price": 67973,
-          "raw_avg_price": 67300,
+          "buy_price": 66518,
+          "sell_price": 69261,
+          "raw_avg_price": 68575,
           "sample_count": 6,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "湖北",
-          "buy_price": 77478,
-          "sell_price": 80674,
-          "raw_avg_price": 79875,
+          "buy_price": 79152,
+          "sell_price": 82416,
+          "raw_avg_price": 81600,
           "sample_count": 6,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "湖南",
-          "buy_price": 76969,
-          "sell_price": 80143,
-          "raw_avg_price": 79350,
+          "buy_price": 78643,
+          "sell_price": 81886,
+          "raw_avg_price": 81075,
           "sample_count": 6,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "福建",
-          "buy_price": 77382,
-          "sell_price": 80572,
-          "raw_avg_price": 79775,
+          "buy_price": 79055,
+          "sell_price": 82315,
+          "raw_avg_price": 81500,
           "sample_count": 6,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "贵州",
-          "buy_price": 77018,
-          "sell_price": 80194,
-          "raw_avg_price": 79400,
+          "buy_price": 78691,
+          "sell_price": 81936,
+          "raw_avg_price": 81125,
           "sample_count": 6,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "重庆",
-          "buy_price": 74278,
-          "sell_price": 77340,
-          "raw_avg_price": 76575,
+          "buy_price": 75878,
+          "sell_price": 79008,
+          "raw_avg_price": 78225,
           "sample_count": 6,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "北京",
-          "buy_price": 77746,
-          "sell_price": 80952,
-          "raw_avg_price": 80150,
+          "buy_price": 79443,
+          "sell_price": 82719,
+          "raw_avg_price": 81900,
           "sample_count": 5,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "吉林",
-          "buy_price": 77648,
-          "sell_price": 80850,
-          "raw_avg_price": 80050,
+          "buy_price": 79346,
+          "sell_price": 82618,
+          "raw_avg_price": 81800,
           "sample_count": 5,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "安徽",
-          "buy_price": 77891,
-          "sell_price": 81103,
-          "raw_avg_price": 80300,
+          "buy_price": 79540,
+          "sell_price": 82820,
+          "raw_avg_price": 82000,
           "sample_count": 5,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "山西",
-          "buy_price": 77746,
-          "sell_price": 80952,
-          "raw_avg_price": 80150,
+          "buy_price": 79443,
+          "sell_price": 82719,
+          "raw_avg_price": 81900,
           "sample_count": 5,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "广西",
-          "buy_price": 77648,
-          "sell_price": 80850,
-          "raw_avg_price": 80050,
+          "buy_price": 79346,
+          "sell_price": 82618,
+          "raw_avg_price": 81800,
           "sample_count": 5,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "江西",
-          "buy_price": 77891,
-          "sell_price": 81103,
-          "raw_avg_price": 80300,
+          "buy_price": 79540,
+          "sell_price": 82820,
+          "raw_avg_price": 82000,
           "sample_count": 5,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "辽宁",
-          "buy_price": 77746,
-          "sell_price": 80952,
-          "raw_avg_price": 80150,
+          "buy_price": 79443,
+          "sell_price": 82719,
+          "raw_avg_price": 81900,
           "sample_count": 5,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "陕西",
-          "buy_price": 77842,
-          "sell_price": 81052,
-          "raw_avg_price": 80250,
+          "buy_price": 79540,
+          "sell_price": 82820,
+          "raw_avg_price": 82000,
           "sample_count": 5,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "黑龙江",
-          "buy_price": 77454,
-          "sell_price": 80648,
-          "raw_avg_price": 79850,
+          "buy_price": 79152,
+          "sell_price": 82416,
+          "raw_avg_price": 81600,
           "sample_count": 5,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "江苏",
-          "buy_price": 78279,
-          "sell_price": 81507,
-          "raw_avg_price": 80700,
+          "buy_price": 79928,
+          "sell_price": 83224,
+          "raw_avg_price": 82400,
           "sample_count": 4,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         }
       ]
     },
@@ -395,7 +395,7 @@
           "sell_price": 1810,
           "raw_avg_price": 1792,
           "sample_count": 8,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "上海",
@@ -403,7 +403,7 @@
           "sell_price": 1868,
           "raw_avg_price": 1850,
           "sample_count": 7,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "北京",
@@ -555,7 +555,7 @@
           "sell_price": 1830,
           "raw_avg_price": 1812,
           "sample_count": 4,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "内蒙古",
@@ -603,7 +603,7 @@
           "sell_price": 1813,
           "raw_avg_price": 1795,
           "sample_count": 4,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "山东",
@@ -611,7 +611,7 @@
           "sell_price": 1840,
           "raw_avg_price": 1822,
           "sample_count": 4,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "山东济南",
@@ -627,7 +627,7 @@
           "sell_price": 1850,
           "raw_avg_price": 1832,
           "sample_count": 4,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "山西晋城",
@@ -643,7 +643,7 @@
           "sell_price": 1793,
           "raw_avg_price": 1775,
           "sample_count": 4,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "新疆",
@@ -659,7 +659,7 @@
           "sell_price": 1898,
           "raw_avg_price": 1880,
           "sample_count": 4,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "江苏南通",
@@ -675,7 +675,7 @@
           "sell_price": 1820,
           "raw_avg_price": 1802,
           "sample_count": 4,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "河北",
@@ -699,7 +699,7 @@
           "sell_price": 1912,
           "raw_avg_price": 1892,
           "sample_count": 4,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "海南",
@@ -715,7 +715,7 @@
           "sell_price": 1850,
           "raw_avg_price": 1832,
           "sample_count": 4,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "湖南",
@@ -875,7 +875,7 @@
           "sell_price": 1540,
           "raw_avg_price": 1525,
           "sample_count": 2,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "浙江宁波",
@@ -908,147 +908,147 @@
       "regions": [
         {
           "region": "云南",
-          "buy_price": 15299,
-          "sell_price": 15930,
-          "raw_avg_price": 15772,
+          "buy_price": 15250,
+          "sell_price": 15880,
+          "raw_avg_price": 15722,
           "sample_count": 4,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "四川",
-          "buy_price": 11386,
-          "sell_price": 11855,
-          "raw_avg_price": 11738,
+          "buy_price": 11312,
+          "sell_price": 11779,
+          "raw_avg_price": 11662,
           "sample_count": 4,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "广东",
-          "buy_price": 13992,
-          "sell_price": 14569,
-          "raw_avg_price": 14425,
+          "buy_price": 13895,
+          "sell_price": 14468,
+          "raw_avg_price": 14325,
           "sample_count": 3,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "佛山",
-          "buy_price": 14416,
-          "sell_price": 15011,
-          "raw_avg_price": 14862,
+          "buy_price": 14320,
+          "sell_price": 14910,
+          "raw_avg_price": 14762,
           "sample_count": 2,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "内蒙古",
-          "buy_price": 14560,
-          "sell_price": 15160,
-          "raw_avg_price": 15010,
+          "buy_price": 14512,
+          "sell_price": 15110,
+          "raw_avg_price": 14960,
           "sample_count": 2,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "安徽",
-          "buy_price": 11374,
-          "sell_price": 11842,
-          "raw_avg_price": 11725,
+          "buy_price": 11300,
+          "sell_price": 11766,
+          "raw_avg_price": 11650,
           "sample_count": 2,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "山东",
-          "buy_price": 11470,
-          "sell_price": 11944,
-          "raw_avg_price": 11825,
+          "buy_price": 11397,
+          "sell_price": 11867,
+          "raw_avg_price": 11750,
           "sample_count": 2,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "山东临沂",
-          "buy_price": 11761,
-          "sell_price": 12246,
-          "raw_avg_price": 12125,
+          "buy_price": 11688,
+          "sell_price": 12170,
+          "raw_avg_price": 12050,
           "sample_count": 2,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "广西",
-          "buy_price": 12038,
-          "sell_price": 12534,
-          "raw_avg_price": 12410,
-          "sample_count": 2,
-          "date": "2026-12-24"
-        },
-        {
-          "region": "河北",
-          "buy_price": 11386,
-          "sell_price": 11855,
-          "raw_avg_price": 11738,
-          "sample_count": 2,
-          "date": "2026-12-24"
-        },
-        {
-          "region": "河南",
           "buy_price": 12014,
           "sell_price": 12508,
           "raw_avg_price": 12385,
           "sample_count": 2,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
+        },
+        {
+          "region": "河北",
+          "buy_price": 11312,
+          "sell_price": 11779,
+          "raw_avg_price": 11662,
+          "sample_count": 2,
+          "date": "2026-12-27"
+        },
+        {
+          "region": "河南",
+          "buy_price": 11990,
+          "sell_price": 12484,
+          "raw_avg_price": 12360,
+          "sample_count": 2,
+          "date": "2026-12-27"
         },
         {
           "region": "湖南",
-          "buy_price": 12110,
-          "sell_price": 12610,
-          "raw_avg_price": 12485,
+          "buy_price": 12086,
+          "sell_price": 12584,
+          "raw_avg_price": 12460,
           "sample_count": 2,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "上海",
-          "buy_price": 8827,
-          "sell_price": 9191,
-          "raw_avg_price": 9100,
+          "buy_price": 8778,
+          "sell_price": 9140,
+          "raw_avg_price": 9050,
           "sample_count": 1,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "山西",
-          "buy_price": 8730,
-          "sell_price": 9090,
-          "raw_avg_price": 9000,
+          "buy_price": 8682,
+          "sell_price": 9040,
+          "raw_avg_price": 8950,
           "sample_count": 1,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "江苏",
-          "buy_price": 13968,
-          "sell_price": 14544,
-          "raw_avg_price": 14400,
+          "buy_price": 13871,
+          "sell_price": 14443,
+          "raw_avg_price": 14300,
           "sample_count": 1,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "浙江",
-          "buy_price": 8827,
-          "sell_price": 9191,
-          "raw_avg_price": 9100,
+          "buy_price": 8778,
+          "sell_price": 9140,
+          "raw_avg_price": 9050,
           "sample_count": 1,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "福建",
-          "buy_price": 8754,
-          "sell_price": 9115,
-          "raw_avg_price": 9025,
+          "buy_price": 8706,
+          "sell_price": 9065,
+          "raw_avg_price": 8975,
           "sample_count": 1,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "贵州",
-          "buy_price": 14041,
-          "sell_price": 14620,
-          "raw_avg_price": 14475,
+          "buy_price": 13944,
+          "sell_price": 14519,
+          "raw_avg_price": 14375,
           "sample_count": 1,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         }
       ]
     },
@@ -1057,11 +1057,11 @@
       "regions": [
         {
           "region": "佛山",
-          "buy_price": 8415,
-          "sell_price": 8762,
-          "raw_avg_price": 8675,
+          "buy_price": 8463,
+          "sell_price": 8812,
+          "raw_avg_price": 8725,
           "sample_count": 12,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "上海",
@@ -1069,7 +1069,7 @@
           "sell_price": 9342,
           "raw_avg_price": 9250,
           "sample_count": 5,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "江苏",
@@ -1077,7 +1077,7 @@
           "sell_price": 9191,
           "raw_avg_price": 9100,
           "sample_count": 5,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "天津",
@@ -1085,15 +1085,15 @@
           "sell_price": 14216,
           "raw_avg_price": 14075,
           "sample_count": 4,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "浙江",
-          "buy_price": 13750,
-          "sell_price": 14317,
-          "raw_avg_price": 14175,
+          "buy_price": 13774,
+          "sell_price": 14342,
+          "raw_avg_price": 14200,
           "sample_count": 4,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "安徽",
@@ -1101,7 +1101,7 @@
           "sell_price": 9191,
           "raw_avg_price": 9100,
           "sample_count": 3,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "江西",
@@ -1109,7 +1109,7 @@
           "sell_price": 9191,
           "raw_avg_price": 9100,
           "sample_count": 3,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "河北保定",
@@ -1117,39 +1117,39 @@
           "sell_price": 11060,
           "raw_avg_price": 10950,
           "sample_count": 3,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "北京",
-          "buy_price": 9530,
-          "sell_price": 9924,
-          "raw_avg_price": 9825,
+          "buy_price": 9603,
+          "sell_price": 9999,
+          "raw_avg_price": 9900,
           "sample_count": 2,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "山东临沂",
-          "buy_price": 13968,
-          "sell_price": 14544,
-          "raw_avg_price": 14400,
+          "buy_price": 13992,
+          "sell_price": 14569,
+          "raw_avg_price": 14425,
           "sample_count": 2,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "广东",
-          "buy_price": 86718,
-          "sell_price": 90294,
-          "raw_avg_price": 89400,
+          "buy_price": 87203,
+          "sell_price": 90799,
+          "raw_avg_price": 89900,
           "sample_count": 1,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "河南",
-          "buy_price": 84584,
-          "sell_price": 88072,
-          "raw_avg_price": 87200,
+          "buy_price": 84778,
+          "sell_price": 88274,
+          "raw_avg_price": 87400,
           "sample_count": 1,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         }
       ]
     },
@@ -1158,11 +1158,11 @@
       "regions": [
         {
           "region": "山东",
-          "buy_price": 281106,
-          "sell_price": 292698,
-          "raw_avg_price": 289800,
+          "buy_price": 283143,
+          "sell_price": 294819,
+          "raw_avg_price": 291900,
           "sample_count": 4,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "上海",
@@ -1203,75 +1203,75 @@
       "regions": [
         {
           "region": "云南",
-          "buy_price": 22878,
-          "sell_price": 23821,
-          "raw_avg_price": 23585,
+          "buy_price": 22771,
+          "sell_price": 23710,
+          "raw_avg_price": 23475,
           "sample_count": 10,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "上海",
-          "buy_price": 24396,
-          "sell_price": 25402,
-          "raw_avg_price": 25150,
+          "buy_price": 24279,
+          "sell_price": 25280,
+          "raw_avg_price": 25030,
           "sample_count": 5,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "佛山",
-          "buy_price": 20128,
-          "sell_price": 20958,
-          "raw_avg_price": 20750,
+          "buy_price": 20030,
+          "sell_price": 20856,
+          "raw_avg_price": 20650,
           "sample_count": 4,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "天津",
-          "buy_price": 23940,
-          "sell_price": 24927,
-          "raw_avg_price": 24680,
+          "buy_price": 23814,
+          "sell_price": 24796,
+          "raw_avg_price": 24550,
           "sample_count": 3,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "广东清远",
-          "buy_price": 24037,
-          "sell_price": 25028,
-          "raw_avg_price": 24780,
+          "buy_price": 23920,
+          "sell_price": 24907,
+          "raw_avg_price": 24660,
           "sample_count": 3,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "江苏",
-          "buy_price": 24396,
-          "sell_price": 25402,
-          "raw_avg_price": 25150,
+          "buy_price": 24279,
+          "sell_price": 25280,
+          "raw_avg_price": 25030,
           "sample_count": 3,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "浙江",
-          "buy_price": 24250,
-          "sell_price": 25250,
-          "raw_avg_price": 25000,
+          "buy_price": 24134,
+          "sell_price": 25129,
+          "raw_avg_price": 24880,
           "sample_count": 3,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "山东临沂",
-          "buy_price": 18576,
-          "sell_price": 19342,
-          "raw_avg_price": 19150,
+          "buy_price": 18478,
+          "sell_price": 19240,
+          "raw_avg_price": 19050,
           "sample_count": 2,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "四川成都",
-          "buy_price": 16296,
-          "sell_price": 16968,
-          "raw_avg_price": 16800,
+          "buy_price": 16199,
+          "sell_price": 16867,
+          "raw_avg_price": 16700,
           "sample_count": 1,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "广西",
@@ -1283,11 +1283,11 @@
         },
         {
           "region": "河北保定",
-          "buy_price": 16248,
-          "sell_price": 16918,
-          "raw_avg_price": 16750,
+          "buy_price": 16150,
+          "sell_price": 16816,
+          "raw_avg_price": 16650,
           "sample_count": 1,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "region": "河南",
@@ -1307,11 +1307,11 @@
         },
         {
           "region": "陕西",
-          "buy_price": 22145,
-          "sell_price": 23058,
-          "raw_avg_price": 22830,
+          "buy_price": 22038,
+          "sell_price": 22947,
+          "raw_avg_price": 22720,
           "sample_count": 1,
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         }
       ]
     }
