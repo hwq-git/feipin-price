@@ -1,15 +1,15 @@
 {
   "version": "3.0.0",
-  "scraped_at": "2026-12-28T18:52:02.689129+00:00",
+  "scraped_at": "2026-12-29T06:48:50.736852+00:00",
   "total_categories": 30,
-  "total_raw": 1366,
+  "total_raw": 1377,
   "success_sites": 2,
   "total_sites": 8,
   "data_source": "真实7+推导0+模拟23",
   "meta": {
     "max_age_days": 7,
-    "stale_dropped": 7620,
-    "upstream_reference_items": 138,
+    "stale_dropped": 7496,
+    "upstream_reference_items": 150,
     "region_estimate": true,
     "data_notice": "js_ 通道为废金属现货基准价（非回收站收购价）；other_ 通道为上游原料/成品纸价，仅作参考，不计入价格中位数。"
   },
@@ -17,16 +17,16 @@
     {
       "category_id": "metal_aluminum",
       "name": "废铝",
-      "buy_price": 14862,
-      "sell_price": 15475,
-      "raw_avg_price": 15298,
+      "buy_price": 14771,
+      "sell_price": 15380,
+      "raw_avg_price": 15204,
       "sample_count": 136,
       "sources": [
         "曲合网",
         "四川绵阳地区系数修正（估算）"
       ],
       "source_type": "market",
-      "scraped_at": "2026-12-28T18:52:02.688217+00:00",
+      "scraped_at": "2026-12-29T06:48:50.736031+00:00",
       "region": "四川绵阳",
       "region_kind": "geo",
       "region_estimate": true,
@@ -37,16 +37,16 @@
     {
       "category_id": "metal_copper",
       "name": "废铜",
-      "buy_price": 73747,
-      "sell_price": 76788,
-      "raw_avg_price": 76028,
+      "buy_price": 72484,
+      "sell_price": 75473,
+      "raw_avg_price": 74726,
       "sample_count": 243,
       "sources": [
         "曲合网",
         "四川绵阳地区系数修正（估算）"
       ],
       "source_type": "market",
-      "scraped_at": "2026-12-28T18:52:02.688256+00:00",
+      "scraped_at": "2026-12-29T06:48:50.736071+00:00",
       "region": "四川绵阳",
       "region_kind": "geo",
       "region_estimate": true,
@@ -57,16 +57,16 @@
     {
       "category_id": "metal_iron",
       "name": "废铁",
-      "buy_price": 1678,
-      "sell_price": 1747,
-      "raw_avg_price": 1730,
+      "buy_price": 1683,
+      "sell_price": 1751,
+      "raw_avg_price": 1734,
       "sample_count": 539,
       "sources": [
         "曲合网",
         "四川绵阳地区系数修正（估算）"
       ],
       "source_type": "market",
-      "scraped_at": "2026-12-28T18:52:02.688347+00:00",
+      "scraped_at": "2026-12-29T06:48:50.736159+00:00",
       "region": "四川绵阳",
       "region_kind": "geo",
       "region_estimate": true,
@@ -77,16 +77,16 @@
     {
       "category_id": "metal_lead",
       "name": "废铅",
-      "buy_price": 13152,
-      "sell_price": 13695,
-      "raw_avg_price": 13560,
+      "buy_price": 13244,
+      "sell_price": 13790,
+      "raw_avg_price": 13654,
       "sample_count": 47,
       "sources": [
         "曲合网",
         "四川绵阳地区系数修正（估算）"
       ],
       "source_type": "market",
-      "scraped_at": "2026-12-28T18:52:02.688356+00:00",
+      "scraped_at": "2026-12-29T06:48:50.736168+00:00",
       "region": "四川绵阳",
       "region_kind": "geo",
       "region_estimate": true,
@@ -106,7 +106,7 @@
         "四川绵阳地区系数修正（估算）"
       ],
       "source_type": "market",
-      "scraped_at": "2026-12-28T18:52:02.688371+00:00",
+      "scraped_at": "2026-12-29T06:48:50.736182+00:00",
       "region": "四川绵阳",
       "region_kind": "geo",
       "region_estimate": true,
@@ -117,16 +117,16 @@
     {
       "category_id": "metal_tin",
       "name": "废锡",
-      "buy_price": 287273,
-      "sell_price": 299120,
-      "raw_avg_price": 296112,
+      "buy_price": 270133,
+      "sell_price": 281273,
+      "raw_avg_price": 278442,
       "sample_count": 30,
       "sources": [
         "曲合网",
         "四川绵阳地区系数修正（估算）"
       ],
       "source_type": "market",
-      "scraped_at": "2026-12-28T18:52:02.688362+00:00",
+      "scraped_at": "2026-12-29T06:48:50.736173+00:00",
       "region": "四川绵阳",
       "region_kind": "geo",
       "region_estimate": true,
@@ -137,16 +137,16 @@
     {
       "category_id": "metal_zinc",
       "name": "废锌",
-      "buy_price": 21992,
-      "sell_price": 22899,
-      "raw_avg_price": 22673,
+      "buy_price": 21874,
+      "sell_price": 22776,
+      "raw_avg_price": 22551,
       "sample_count": 57,
       "sources": [
         "曲合网",
         "四川绵阳地区系数修正（估算）"
       ],
       "source_type": "market",
-      "scraped_at": "2026-12-28T18:52:02.688184+00:00",
+      "scraped_at": "2026-12-29T06:48:50.736002+00:00",
       "region": "四川绵阳",
       "region_kind": "geo",
       "region_estimate": true,
@@ -157,15 +157,15 @@
     {
       "category_id": "appliance_ac",
       "name": "废空调",
-      "buy_price": 115,
-      "sell_price": 180,
-      "raw_avg_price": 147,
+      "buy_price": 112,
+      "sell_price": 171,
+      "raw_avg_price": 141,
       "sample_count": 1,
       "sources": [
         "行情参考价（模拟）",
         "四川绵阳地区系数修正（估算）"
       ],
-      "scraped_at": "2026-12-28T18:52:02.688527+00:00",
+      "scraped_at": "2026-12-29T06:48:50.736322+00:00",
       "region": "四川绵阳",
       "region_kind": "geo",
       "region_estimate": true,
@@ -177,15 +177,15 @@
     {
       "category_id": "appliance_fridge",
       "name": "废冰箱",
-      "buy_price": 76,
-      "sell_price": 129,
-      "raw_avg_price": 103,
+      "buy_price": 74,
+      "sell_price": 126,
+      "raw_avg_price": 101,
       "sample_count": 1,
       "sources": [
         "行情参考价（模拟）",
         "四川绵阳地区系数修正（估算）"
       ],
-      "scraped_at": "2026-12-28T18:52:02.688523+00:00",
+      "scraped_at": "2026-12-29T06:48:50.736317+00:00",
       "region": "四川绵阳",
       "region_kind": "geo",
       "region_estimate": true,
@@ -197,15 +197,15 @@
     {
       "category_id": "appliance_phone",
       "name": "废手机",
-      "buy_price": 15,
-      "sell_price": 69,
-      "raw_avg_price": 42,
+      "buy_price": 14,
+      "sell_price": 64,
+      "raw_avg_price": 39,
       "sample_count": 1,
       "sources": [
         "行情参考价（模拟）",
         "四川绵阳地区系数修正（估算）"
       ],
-      "scraped_at": "2026-12-28T18:52:02.688531+00:00",
+      "scraped_at": "2026-12-29T06:48:50.736326+00:00",
       "region": "四川绵阳",
       "region_kind": "geo",
       "region_estimate": true,
@@ -217,15 +217,15 @@
     {
       "category_id": "appliance_tv",
       "name": "废电视",
-      "buy_price": 49,
-      "sell_price": 105,
-      "raw_avg_price": 77,
+      "buy_price": 50,
+      "sell_price": 108,
+      "raw_avg_price": 79,
       "sample_count": 1,
       "sources": [
         "行情参考价（模拟）",
         "四川绵阳地区系数修正（估算）"
       ],
-      "scraped_at": "2026-12-28T18:52:02.688529+00:00",
+      "scraped_at": "2026-12-29T06:48:50.736324+00:00",
       "region": "四川绵阳",
       "region_kind": "geo",
       "region_estimate": true,
@@ -237,15 +237,15 @@
     {
       "category_id": "appliance_washer",
       "name": "废洗衣机",
-      "buy_price": 56,
-      "sell_price": 111,
+      "buy_price": 59,
+      "sell_price": 108,
       "raw_avg_price": 84,
       "sample_count": 1,
       "sources": [
         "行情参考价（模拟）",
         "四川绵阳地区系数修正（估算）"
       ],
-      "scraped_at": "2026-12-28T18:52:02.688525+00:00",
+      "scraped_at": "2026-12-29T06:48:50.736320+00:00",
       "region": "四川绵阳",
       "region_kind": "geo",
       "region_estimate": true,
@@ -257,15 +257,15 @@
     {
       "category_id": "glass_bottle",
       "name": "瓶玻璃",
-      "buy_price": 642,
-      "sell_price": 745,
-      "raw_avg_price": 693,
+      "buy_price": 658,
+      "sell_price": 769,
+      "raw_avg_price": 714,
       "sample_count": 1,
       "sources": [
         "行情参考价（模拟）",
         "四川绵阳地区系数修正（估算）"
       ],
-      "scraped_at": "2026-12-28T18:52:02.688520+00:00",
+      "scraped_at": "2026-12-29T06:48:50.736315+00:00",
       "region": "四川绵阳",
       "region_kind": "geo",
       "region_estimate": true,
@@ -277,15 +277,15 @@
     {
       "category_id": "glass_flat",
       "name": "平板玻璃",
-      "buy_price": 820,
-      "sell_price": 935,
-      "raw_avg_price": 878,
+      "buy_price": 845,
+      "sell_price": 956,
+      "raw_avg_price": 901,
       "sample_count": 1,
       "sources": [
         "行情参考价（模拟）",
         "四川绵阳地区系数修正（估算）"
       ],
-      "scraped_at": "2026-12-28T18:52:02.688518+00:00",
+      "scraped_at": "2026-12-29T06:48:50.736313+00:00",
       "region": "四川绵阳",
       "region_kind": "geo",
       "region_estimate": true,
@@ -297,15 +297,15 @@
     {
       "category_id": "paper_baizhibian",
       "name": "白纸边",
-      "buy_price": 1783,
-      "sell_price": 1895,
-      "raw_avg_price": 1839,
+      "buy_price": 1739,
+      "sell_price": 1845,
+      "raw_avg_price": 1792,
       "sample_count": 1,
       "sources": [
         "行情参考价（模拟）",
         "四川绵阳地区系数修正（估算）"
       ],
-      "scraped_at": "2026-12-28T18:52:02.688474+00:00",
+      "scraped_at": "2026-12-29T06:48:50.736270+00:00",
       "region": "四川绵阳",
       "region_kind": "geo",
       "region_estimate": true,
@@ -317,15 +317,15 @@
     {
       "category_id": "paper_baozhi",
       "name": "报纸",
-      "buy_price": 1565,
-      "sell_price": 1661,
-      "raw_avg_price": 1613,
+      "buy_price": 1561,
+      "sell_price": 1679,
+      "raw_avg_price": 1620,
       "sample_count": 1,
       "sources": [
         "行情参考价（模拟）",
         "四川绵阳地区系数修正（估算）"
       ],
-      "scraped_at": "2026-12-28T18:52:02.688466+00:00",
+      "scraped_at": "2026-12-29T06:48:50.736261+00:00",
       "region": "四川绵阳",
       "region_kind": "geo",
       "region_estimate": true,
@@ -337,15 +337,15 @@
     {
       "category_id": "paper_huangban",
       "name": "黄板纸",
-      "buy_price": 1412,
-      "sell_price": 1538,
-      "raw_avg_price": 1475,
+      "buy_price": 1406,
+      "sell_price": 1521,
+      "raw_avg_price": 1464,
       "sample_count": 1,
       "sources": [
         "行情参考价（模拟）",
         "四川绵阳地区系数修正（估算）"
       ],
-      "scraped_at": "2026-12-28T18:52:02.688458+00:00",
+      "scraped_at": "2026-12-29T06:48:50.736253+00:00",
       "region": "四川绵阳",
       "region_kind": "geo",
       "region_estimate": true,
@@ -357,15 +357,15 @@
     {
       "category_id": "paper_hunhe",
       "name": "混合废纸",
-      "buy_price": 1044,
-      "sell_price": 1159,
-      "raw_avg_price": 1102,
+      "buy_price": 1032,
+      "sell_price": 1137,
+      "raw_avg_price": 1084,
       "sample_count": 1,
       "sources": [
         "行情参考价（模拟）",
         "四川绵阳地区系数修正（估算）"
       ],
-      "scraped_at": "2026-12-28T18:52:02.688476+00:00",
+      "scraped_at": "2026-12-29T06:48:50.736273+00:00",
       "region": "四川绵阳",
       "region_kind": "geo",
       "region_estimate": true,
@@ -377,15 +377,15 @@
     {
       "category_id": "paper_shuzhi",
       "name": "书纸",
-      "buy_price": 1243,
-      "sell_price": 1344,
-      "raw_avg_price": 1294,
+      "buy_price": 1221,
+      "sell_price": 1326,
+      "raw_avg_price": 1273,
       "sample_count": 1,
       "sources": [
         "行情参考价（模拟）",
         "四川绵阳地区系数修正（估算）"
       ],
-      "scraped_at": "2026-12-28T18:52:02.688463+00:00",
+      "scraped_at": "2026-12-29T06:48:50.736258+00:00",
       "region": "四川绵阳",
       "region_kind": "geo",
       "region_estimate": true,
@@ -397,15 +397,15 @@
     {
       "category_id": "paper_waiboxhi",
       "name": "瓦楞纸",
-      "buy_price": 1300,
-      "sell_price": 1418,
-      "raw_avg_price": 1359,
+      "buy_price": 1274,
+      "sell_price": 1371,
+      "raw_avg_price": 1322,
       "sample_count": 1,
       "sources": [
         "行情参考价（模拟）",
         "四川绵阳地区系数修正（估算）"
       ],
-      "scraped_at": "2026-12-28T18:52:02.688471+00:00",
+      "scraped_at": "2026-12-29T06:48:50.736267+00:00",
       "region": "四川绵阳",
       "region_kind": "geo",
       "region_estimate": true,
@@ -417,15 +417,15 @@
     {
       "category_id": "paper_zhixiang",
       "name": "纸箱",
-      "buy_price": 1368,
-      "sell_price": 1477,
-      "raw_avg_price": 1423,
+      "buy_price": 1334,
+      "sell_price": 1454,
+      "raw_avg_price": 1394,
       "sample_count": 1,
       "sources": [
         "行情参考价（模拟）",
         "四川绵阳地区系数修正（估算）"
       ],
-      "scraped_at": "2026-12-28T18:52:02.688469+00:00",
+      "scraped_at": "2026-12-29T06:48:50.736264+00:00",
       "region": "四川绵阳",
       "region_kind": "geo",
       "region_estimate": true,
@@ -437,15 +437,15 @@
     {
       "category_id": "plastic_abs",
       "name": "ABS",
-      "buy_price": 7866,
-      "sell_price": 8190,
-      "raw_avg_price": 8028,
+      "buy_price": 8219,
+      "sell_price": 8516,
+      "raw_avg_price": 8368,
       "sample_count": 1,
       "sources": [
         "行情参考价（模拟）",
         "四川绵阳地区系数修正（估算）"
       ],
-      "scraped_at": "2026-12-28T18:52:02.688495+00:00",
+      "scraped_at": "2026-12-29T06:48:50.736291+00:00",
       "region": "四川绵阳",
       "region_kind": "geo",
       "region_estimate": true,
@@ -457,15 +457,15 @@
     {
       "category_id": "plastic_pc",
       "name": "PC塑料",
-      "buy_price": 8960,
-      "sell_price": 9295,
-      "raw_avg_price": 9128,
+      "buy_price": 8556,
+      "sell_price": 8924,
+      "raw_avg_price": 8740,
       "sample_count": 1,
       "sources": [
         "行情参考价（模拟）",
         "四川绵阳地区系数修正（估算）"
       ],
-      "scraped_at": "2026-12-28T18:52:02.688498+00:00",
+      "scraped_at": "2026-12-29T06:48:50.736293+00:00",
       "region": "四川绵阳",
       "region_kind": "geo",
       "region_estimate": true,
@@ -477,15 +477,15 @@
     {
       "category_id": "plastic_pe",
       "name": "PE膜",
-      "buy_price": 3671,
-      "sell_price": 3903,
-      "raw_avg_price": 3787,
+      "buy_price": 3574,
+      "sell_price": 3774,
+      "raw_avg_price": 3674,
       "sample_count": 1,
       "sources": [
         "行情参考价（模拟）",
         "四川绵阳地区系数修正（估算）"
       ],
-      "scraped_at": "2026-12-28T18:52:02.688487+00:00",
+      "scraped_at": "2026-12-29T06:48:50.736283+00:00",
       "region": "四川绵阳",
       "region_kind": "geo",
       "region_estimate": true,
@@ -497,15 +497,15 @@
     {
       "category_id": "plastic_pet",
       "name": "PET瓶片",
-      "buy_price": 4051,
-      "sell_price": 4248,
-      "raw_avg_price": 4149,
+      "buy_price": 4140,
+      "sell_price": 4362,
+      "raw_avg_price": 4251,
       "sample_count": 1,
       "sources": [
         "行情参考价（模拟）",
         "四川绵阳地区系数修正（估算）"
       ],
-      "scraped_at": "2026-12-28T18:52:02.688483+00:00",
+      "scraped_at": "2026-12-29T06:48:50.736279+00:00",
       "region": "四川绵阳",
       "region_kind": "geo",
       "region_estimate": true,
@@ -517,15 +517,15 @@
     {
       "category_id": "plastic_pp",
       "name": "PP编织袋",
-      "buy_price": 3349,
-      "sell_price": 3554,
-      "raw_avg_price": 3451,
+      "buy_price": 3454,
+      "sell_price": 3703,
+      "raw_avg_price": 3579,
       "sample_count": 1,
       "sources": [
         "行情参考价（模拟）",
         "四川绵阳地区系数修正（估算）"
       ],
-      "scraped_at": "2026-12-28T18:52:02.688491+00:00",
+      "scraped_at": "2026-12-29T06:48:50.736286+00:00",
       "region": "四川绵阳",
       "region_kind": "geo",
       "region_estimate": true,
@@ -537,15 +537,15 @@
     {
       "category_id": "plastic_ps",
       "name": "PS塑料",
-      "buy_price": 5599,
-      "sell_price": 5965,
-      "raw_avg_price": 5782,
+      "buy_price": 5727,
+      "sell_price": 6050,
+      "raw_avg_price": 5889,
       "sample_count": 1,
       "sources": [
         "行情参考价（模拟）",
         "四川绵阳地区系数修正（估算）"
       ],
-      "scraped_at": "2026-12-28T18:52:02.688501+00:00",
+      "scraped_at": "2026-12-29T06:48:50.736295+00:00",
       "region": "四川绵阳",
       "region_kind": "geo",
       "region_estimate": true,
@@ -557,15 +557,15 @@
     {
       "category_id": "plastic_pvc",
       "name": "PVC硬质",
-      "buy_price": 3097,
-      "sell_price": 3319,
-      "raw_avg_price": 3209,
+      "buy_price": 3133,
+      "sell_price": 3356,
+      "raw_avg_price": 3245,
       "sample_count": 1,
       "sources": [
         "行情参考价（模拟）",
         "四川绵阳地区系数修正（估算）"
       ],
-      "scraped_at": "2026-12-28T18:52:02.688493+00:00",
+      "scraped_at": "2026-12-29T06:48:50.736288+00:00",
       "region": "四川绵阳",
       "region_kind": "geo",
       "region_estimate": true,
@@ -577,15 +577,15 @@
     {
       "category_id": "rubber_hose",
       "name": "废胶管",
-      "buy_price": 1764,
-      "sell_price": 1936,
-      "raw_avg_price": 1851,
+      "buy_price": 1715,
+      "sell_price": 1868,
+      "raw_avg_price": 1792,
       "sample_count": 1,
       "sources": [
         "行情参考价（模拟）",
         "四川绵阳地区系数修正（估算）"
       ],
-      "scraped_at": "2026-12-28T18:52:02.688536+00:00",
+      "scraped_at": "2026-12-29T06:48:50.736331+00:00",
       "region": "四川绵阳",
       "region_kind": "geo",
       "region_estimate": true,
@@ -597,15 +597,15 @@
     {
       "category_id": "rubber_tire",
       "name": "废轮胎",
-      "buy_price": 1173,
-      "sell_price": 1331,
-      "raw_avg_price": 1251,
+      "buy_price": 1166,
+      "sell_price": 1324,
+      "raw_avg_price": 1245,
       "sample_count": 1,
       "sources": [
         "行情参考价（模拟）",
         "四川绵阳地区系数修正（估算）"
       ],
-      "scraped_at": "2026-12-28T18:52:02.688533+00:00",
+      "scraped_at": "2026-12-29T06:48:50.736329+00:00",
       "region": "四川绵阳",
       "region_kind": "geo",
       "region_estimate": true,
@@ -617,12 +617,30 @@
   ],
   "upstream_reference": [
     {
-      "name": "ABS(-)",
+      "name": "ABS(镇江奇美)",
       "category_id": "plastic_abs",
-      "region": "-",
-      "region_kind": "unknown",
-      "price": 12366.67,
-      "time_ms": 1798387200000,
+      "region": "镇江奇美",
+      "region_kind": "brand",
+      "price": 21800.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "ABS(台湾奇美)",
+      "category_id": "plastic_abs",
+      "region": "台湾奇美",
+      "region_kind": "brand",
+      "price": 17200.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "ABS(台湾奇美)",
+      "category_id": "plastic_abs",
+      "region": "台湾奇美",
+      "region_kind": "brand",
+      "price": 15500.0,
+      "time_ms": 1798473600000,
       "source_detail": "上游原料价（参考）"
     },
     {
@@ -630,7 +648,511 @@
       "category_id": "plastic_abs",
       "region": "镇江奇美",
       "region_kind": "brand",
-      "price": 21800.0,
+      "price": 12200.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "ABS(宁波台化)",
+      "category_id": "plastic_abs",
+      "region": "宁波台化",
+      "region_kind": "geo",
+      "price": 12000.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "EVA(乐天化学)",
+      "category_id": "plastic_pe",
+      "region": "乐天化学",
+      "region_kind": "brand",
+      "price": 16800.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "EVA(北京有机)",
+      "category_id": "plastic_pe",
+      "region": "北京有机",
+      "region_kind": "geo",
+      "price": 12600.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "EVA(陶氏杜邦)",
+      "category_id": "plastic_pe",
+      "region": "陶氏杜邦",
+      "region_kind": "brand",
+      "price": 16500.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "PA66(美国杜邦)",
+      "category_id": "plastic_abs",
+      "region": "美国杜邦",
+      "region_kind": "brand",
+      "price": 27.5,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "PA66(美国杜邦)",
+      "category_id": "plastic_abs",
+      "region": "美国杜邦",
+      "region_kind": "brand",
+      "price": 23.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "PA66(平顶山神马)",
+      "category_id": "plastic_abs",
+      "region": "平顶山神马",
+      "region_kind": "geo",
+      "price": 21000.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "PA66(德国巴斯夫)",
+      "category_id": "plastic_abs",
+      "region": "德国巴斯夫",
+      "region_kind": "brand",
+      "price": 31200.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "PA66(德国巴斯夫)",
+      "category_id": "plastic_abs",
+      "region": "德国巴斯夫",
+      "region_kind": "brand",
+      "price": 25100.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "PC(科思创)",
+      "category_id": "plastic_pc",
+      "region": "科思创",
+      "region_kind": "geo",
+      "price": 18200.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "PC(沙伯基础)",
+      "category_id": "plastic_pc",
+      "region": "沙伯基础",
+      "region_kind": "geo",
+      "price": 15800.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "PC(万华)",
+      "category_id": "plastic_pc",
+      "region": "万华",
+      "region_kind": "brand",
+      "price": 17500.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "PC(沙伯基础)",
+      "category_id": "plastic_pc",
+      "region": "沙伯基础",
+      "region_kind": "geo",
+      "price": 14500.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "PC(鲁西化工)",
+      "category_id": "plastic_pc",
+      "region": "鲁西化工",
+      "region_kind": "brand",
+      "price": 15500.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "PCTG(美国伊士曼)",
+      "category_id": "plastic_pc",
+      "region": "美国伊士曼",
+      "region_kind": "brand",
+      "price": 45000.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "PCTG(韩国SK)",
+      "category_id": "plastic_pc",
+      "region": "韩国SK",
+      "region_kind": "geo",
+      "price": 24500.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "PETG颗粒(华宏化纤)",
+      "category_id": "plastic_pet",
+      "region": "华宏化纤",
+      "region_kind": "brand",
+      "price": 9980.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "POM(日本宝理)",
+      "category_id": "plastic_abs",
+      "region": "日本宝理",
+      "region_kind": "geo",
+      "price": 28500.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "POM(美国杜邦)",
+      "category_id": "plastic_abs",
+      "region": "美国杜邦",
+      "region_kind": "brand",
+      "price": 46500.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "POM(陶氏杜邦)",
+      "category_id": "plastic_abs",
+      "region": "陶氏杜邦",
+      "region_kind": "brand",
+      "price": 45800.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "PP(宁波台塑)",
+      "category_id": "plastic_pp",
+      "region": "宁波台塑",
+      "region_kind": "geo",
+      "price": 12000.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "碱式聚合氯化铝(顺之邦)",
+      "category_id": "metal_aluminum",
+      "region": "顺之邦",
+      "region_kind": "geo",
+      "price": 900.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "焦磷酸铜(丰化)",
+      "category_id": "metal_copper",
+      "region": "丰化",
+      "region_kind": "geo",
+      "price": 35500.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "聚丙烯酰胺(国产)",
+      "category_id": "plastic_pp",
+      "region": "国产",
+      "region_kind": "brand",
+      "price": 8600.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "聚丙烯酰胺(实建化学)",
+      "category_id": "plastic_pp",
+      "region": "实建化学",
+      "region_kind": "brand",
+      "price": 9200.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "聚丙烯酰胺(顺之邦)",
+      "category_id": "plastic_pp",
+      "region": "顺之邦",
+      "region_kind": "geo",
+      "price": 5000.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "聚丙烯酰胺(尚马化工)",
+      "category_id": "plastic_pp",
+      "region": "尚马化工",
+      "region_kind": "brand",
+      "price": 15000.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "聚丙烯酰胺(河南)",
+      "category_id": "plastic_pp",
+      "region": "河南",
+      "region_kind": "geo",
+      "price": 9700.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "聚丙烯酰胺(国产)",
+      "category_id": "plastic_pp",
+      "region": "国产",
+      "region_kind": "brand",
+      "price": 7500.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "聚丙烯酰胺(河南)",
+      "category_id": "plastic_pp",
+      "region": "河南",
+      "region_kind": "geo",
+      "price": 6100.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "聚丙烯酰胺(国产)",
+      "category_id": "plastic_pp",
+      "region": "国产",
+      "region_kind": "brand",
+      "price": 9500.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "聚丙烯酰胺(河南)",
+      "category_id": "plastic_pp",
+      "region": "河南",
+      "region_kind": "geo",
+      "price": 7800.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "聚合硫酸铁(国产)",
+      "category_id": "metal_iron",
+      "region": "国产",
+      "region_kind": "brand",
+      "price": 1880.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "聚合硫酸铁(实建化学)",
+      "category_id": "metal_iron",
+      "region": "实建化学",
+      "region_kind": "brand",
+      "price": 1880.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "聚合氯化铝(顺之邦)",
+      "category_id": "metal_aluminum",
+      "region": "顺之邦",
+      "region_kind": "geo",
+      "price": 1400.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "聚合氯化铝(实建化学)",
+      "category_id": "metal_aluminum",
+      "region": "实建化学",
+      "region_kind": "brand",
+      "price": 2020.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "聚合氯化铝(河南)",
+      "category_id": "metal_aluminum",
+      "region": "河南",
+      "region_kind": "geo",
+      "price": 2020.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "聚合氯化铝(国产)",
+      "category_id": "metal_aluminum",
+      "region": "国产",
+      "region_kind": "brand",
+      "price": 1830.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "聚合氯化铝(宝鑫)",
+      "category_id": "metal_aluminum",
+      "region": "宝鑫",
+      "region_kind": "geo",
+      "price": 1100.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "聚合氯化铝铁(河南顺之邦)",
+      "category_id": "metal_iron",
+      "region": "河南顺之邦",
+      "region_kind": "geo",
+      "price": 1000.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "聚合氯化铝铁（PAFC）(河南顺之邦)",
+      "category_id": "metal_iron",
+      "region": "河南顺之邦",
+      "region_kind": "geo",
+      "price": 1000.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "聚乙二醇（PEG）(实建化学)",
+      "category_id": "plastic_pe",
+      "region": "实建化学",
+      "region_kind": "brand",
+      "price": 10600.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "硫酸铝(山东)",
+      "category_id": "metal_aluminum",
+      "region": "山东",
+      "region_kind": "geo",
+      "price": 1880.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "硫酸铜(国产)",
+      "category_id": "metal_copper",
+      "region": "国产",
+      "region_kind": "brand",
+      "price": 23000.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "硫酸铜(实建化学)",
+      "category_id": "metal_copper",
+      "region": "实建化学",
+      "region_kind": "brand",
+      "price": 21000.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "硫酸亚铁(国产)",
+      "category_id": "metal_iron",
+      "region": "国产",
+      "region_kind": "brand",
+      "price": 1500.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "硫酸亚铁(顺之邦)",
+      "category_id": "metal_iron",
+      "region": "顺之邦",
+      "region_kind": "geo",
+      "price": 800.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "硫酸亚铁(实建化学)",
+      "category_id": "metal_iron",
+      "region": "实建化学",
+      "region_kind": "brand",
+      "price": 1500.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "硫酸亚铁(赛腾环保)",
+      "category_id": "metal_iron",
+      "region": "赛腾环保",
+      "region_kind": "geo",
+      "price": 1350.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "三氯化铁(山东)",
+      "category_id": "metal_iron",
+      "region": "山东",
+      "region_kind": "geo",
+      "price": 4050.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "无水三氯化铝(山东)",
+      "category_id": "metal_aluminum",
+      "region": "山东",
+      "region_kind": "geo",
+      "price": 5600.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "无水三氯化铁(山东)",
+      "category_id": "metal_iron",
+      "region": "山东",
+      "region_kind": "geo",
+      "price": 2700.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "五水硫酸铜(国产)",
+      "category_id": "metal_copper",
+      "region": "国产",
+      "region_kind": "brand",
+      "price": 24000.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "液体无铁硫酸铝(河南商丘)",
+      "category_id": "metal_iron",
+      "region": "河南商丘",
+      "region_kind": "geo",
+      "price": 550.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "天然橡胶(海南宝岛)",
+      "category_id": "rubber_tire",
+      "region": "海南宝岛",
+      "region_kind": "geo",
+      "price": 20400.0,
+      "time_ms": 1798473600000,
+      "source_detail": "上游原料价（参考）"
+    },
+    {
+      "name": "ABS(-)",
+      "category_id": "plastic_abs",
+      "region": "-",
+      "region_kind": "unknown",
+      "price": 12366.67,
       "time_ms": 1798387200000,
       "source_detail": "上游原料价（参考）"
     },
@@ -648,24 +1170,6 @@
       "category_id": "plastic_abs",
       "region": "台湾奇美",
       "region_kind": "brand",
-      "price": 17200.0,
-      "time_ms": 1798387200000,
-      "source_detail": "上游原料价（参考）"
-    },
-    {
-      "name": "ABS(台湾奇美)",
-      "category_id": "plastic_abs",
-      "region": "台湾奇美",
-      "region_kind": "brand",
-      "price": 15500.0,
-      "time_ms": 1798387200000,
-      "source_detail": "上游原料价（参考）"
-    },
-    {
-      "name": "ABS(台湾奇美)",
-      "category_id": "plastic_abs",
-      "region": "台湾奇美",
-      "region_kind": "brand",
       "price": 14500.0,
       "time_ms": 1798387200000,
       "source_detail": "上游原料价（参考）"
@@ -675,25 +1179,7 @@
       "category_id": "plastic_abs",
       "region": "镇江奇美",
       "region_kind": "brand",
-      "price": 12200.0,
-      "time_ms": 1798387200000,
-      "source_detail": "上游原料价（参考）"
-    },
-    {
-      "name": "ABS(镇江奇美)",
-      "category_id": "plastic_abs",
-      "region": "镇江奇美",
-      "region_kind": "brand",
       "price": 20000.0,
-      "time_ms": 1798387200000,
-      "source_detail": "上游原料价（参考）"
-    },
-    {
-      "name": "ABS(宁波台化)",
-      "category_id": "plastic_abs",
-      "region": "宁波台化",
-      "region_kind": "geo",
-      "price": 12000.0,
       "time_ms": 1798387200000,
       "source_detail": "上游原料价（参考）"
     },
@@ -725,38 +1211,11 @@
       "source_detail": "上游原料价（参考）"
     },
     {
-      "name": "EVA(乐天化学)",
-      "category_id": "plastic_pe",
-      "region": "乐天化学",
-      "region_kind": "brand",
-      "price": 16800.0,
-      "time_ms": 1798387200000,
-      "source_detail": "上游原料价（参考）"
-    },
-    {
       "name": "EVA(美国杜邦)",
       "category_id": "plastic_pe",
       "region": "美国杜邦",
       "region_kind": "brand",
       "price": 19000.0,
-      "time_ms": 1798387200000,
-      "source_detail": "上游原料价（参考）"
-    },
-    {
-      "name": "EVA(北京有机)",
-      "category_id": "plastic_pe",
-      "region": "北京有机",
-      "region_kind": "geo",
-      "price": 12600.0,
-      "time_ms": 1798387200000,
-      "source_detail": "上游原料价（参考）"
-    },
-    {
-      "name": "EVA(陶氏杜邦)",
-      "category_id": "plastic_pe",
-      "region": "陶氏杜邦",
-      "region_kind": "brand",
-      "price": 16500.0,
       "time_ms": 1798387200000,
       "source_detail": "上游原料价（参考）"
     },
@@ -860,15 +1319,6 @@
       "source_detail": "上游原料价（参考）"
     },
     {
-      "name": "PA66(美国杜邦)",
-      "category_id": "plastic_abs",
-      "region": "美国杜邦",
-      "region_kind": "brand",
-      "price": 27.5,
-      "time_ms": 1798387200000,
-      "source_detail": "上游原料价（参考）"
-    },
-    {
       "name": "PA66(古比雪夫氮)",
       "category_id": "plastic_abs",
       "region": "古比雪夫氮",
@@ -882,43 +1332,7 @@
       "category_id": "plastic_abs",
       "region": "美国杜邦",
       "region_kind": "brand",
-      "price": 23.0,
-      "time_ms": 1798387200000,
-      "source_detail": "上游原料价（参考）"
-    },
-    {
-      "name": "PA66(美国杜邦)",
-      "category_id": "plastic_abs",
-      "region": "美国杜邦",
-      "region_kind": "brand",
       "price": 26000.0,
-      "time_ms": 1798387200000,
-      "source_detail": "上游原料价（参考）"
-    },
-    {
-      "name": "PA66(平顶山神马)",
-      "category_id": "plastic_abs",
-      "region": "平顶山神马",
-      "region_kind": "geo",
-      "price": 21000.0,
-      "time_ms": 1798387200000,
-      "source_detail": "上游原料价（参考）"
-    },
-    {
-      "name": "PA66(德国巴斯夫)",
-      "category_id": "plastic_abs",
-      "region": "德国巴斯夫",
-      "region_kind": "brand",
-      "price": 31200.0,
-      "time_ms": 1798387200000,
-      "source_detail": "上游原料价（参考）"
-    },
-    {
-      "name": "PA66(德国巴斯夫)",
-      "category_id": "plastic_abs",
-      "region": "德国巴斯夫",
-      "region_kind": "brand",
-      "price": 25100.0,
       "time_ms": 1798387200000,
       "source_detail": "上游原料价（参考）"
     },
@@ -946,33 +1360,6 @@
       "region": "盛通聚源",
       "region_kind": "geo",
       "price": 13600.0,
-      "time_ms": 1798387200000,
-      "source_detail": "上游原料价（参考）"
-    },
-    {
-      "name": "PC(万华)",
-      "category_id": "plastic_pc",
-      "region": "万华",
-      "region_kind": "brand",
-      "price": 17500.0,
-      "time_ms": 1798387200000,
-      "source_detail": "上游原料价（参考）"
-    },
-    {
-      "name": "PC(沙伯基础)",
-      "category_id": "plastic_pc",
-      "region": "沙伯基础",
-      "region_kind": "geo",
-      "price": 14500.0,
-      "time_ms": 1798387200000,
-      "source_detail": "上游原料价（参考）"
-    },
-    {
-      "name": "PC(鲁西化工)",
-      "category_id": "plastic_pc",
-      "region": "鲁西化工",
-      "region_kind": "brand",
-      "price": 15500.0,
       "time_ms": 1798387200000,
       "source_detail": "上游原料价（参考）"
     },
@@ -1008,24 +1395,6 @@
       "category_id": "plastic_pc",
       "region": "美国伊士曼",
       "region_kind": "brand",
-      "price": 45000.0,
-      "time_ms": 1798387200000,
-      "source_detail": "上游原料价（参考）"
-    },
-    {
-      "name": "PCTG(韩国SK)",
-      "category_id": "plastic_pc",
-      "region": "韩国SK",
-      "region_kind": "geo",
-      "price": 24500.0,
-      "time_ms": 1798387200000,
-      "source_detail": "上游原料价（参考）"
-    },
-    {
-      "name": "PCTG(美国伊士曼)",
-      "category_id": "plastic_pc",
-      "region": "美国伊士曼",
-      "region_kind": "brand",
       "price": 45500.0,
       "time_ms": 1798387200000,
       "source_detail": "上游原料价（参考）"
@@ -1045,15 +1414,6 @@
       "region": "-",
       "region_kind": "unknown",
       "price": 8377.83,
-      "time_ms": 1798387200000,
-      "source_detail": "上游原料价（参考）"
-    },
-    {
-      "name": "PETG颗粒(华宏化纤)",
-      "category_id": "plastic_pet",
-      "region": "华宏化纤",
-      "region_kind": "brand",
-      "price": 9980.0,
       "time_ms": 1798387200000,
       "source_detail": "上游原料价（参考）"
     },
@@ -1098,34 +1458,7 @@
       "category_id": "plastic_abs",
       "region": "日本宝理",
       "region_kind": "geo",
-      "price": 28500.0,
-      "time_ms": 1798387200000,
-      "source_detail": "上游原料价（参考）"
-    },
-    {
-      "name": "POM(美国杜邦)",
-      "category_id": "plastic_abs",
-      "region": "美国杜邦",
-      "region_kind": "brand",
-      "price": 46500.0,
-      "time_ms": 1798387200000,
-      "source_detail": "上游原料价（参考）"
-    },
-    {
-      "name": "POM(日本宝理)",
-      "category_id": "plastic_abs",
-      "region": "日本宝理",
-      "region_kind": "geo",
       "price": 24500.0,
-      "time_ms": 1798387200000,
-      "source_detail": "上游原料价（参考）"
-    },
-    {
-      "name": "POM(陶氏杜邦)",
-      "category_id": "plastic_abs",
-      "region": "陶氏杜邦",
-      "region_kind": "brand",
-      "price": 45800.0,
       "time_ms": 1798387200000,
       "source_detail": "上游原料价（参考）"
     },
@@ -1206,15 +1539,6 @@
       "category_id": "plastic_pp",
       "region": "扬子石化",
       "region_kind": "brand",
-      "price": 12000.0,
-      "time_ms": 1798387200000,
-      "source_detail": "上游原料价（参考）"
-    },
-    {
-      "name": "PP(宁波台塑)",
-      "category_id": "plastic_pp",
-      "region": "宁波台塑",
-      "region_kind": "geo",
       "price": 12000.0,
       "time_ms": 1798387200000,
       "source_detail": "上游原料价（参考）"
@@ -1445,33 +1769,6 @@
       "source_detail": "上游原料价（参考）"
     },
     {
-      "name": "碱式聚合氯化铝(顺之邦)",
-      "category_id": "metal_aluminum",
-      "region": "顺之邦",
-      "region_kind": "geo",
-      "price": 900.0,
-      "time_ms": 1798387200000,
-      "source_detail": "上游原料价（参考）"
-    },
-    {
-      "name": "焦磷酸铜(丰化)",
-      "category_id": "metal_copper",
-      "region": "丰化",
-      "region_kind": "geo",
-      "price": 35500.0,
-      "time_ms": 1798387200000,
-      "source_detail": "上游原料价（参考）"
-    },
-    {
-      "name": "聚丙烯酰胺(国产)",
-      "category_id": "plastic_pp",
-      "region": "国产",
-      "region_kind": "brand",
-      "price": 8600.0,
-      "time_ms": 1798387200000,
-      "source_detail": "上游原料价（参考）"
-    },
-    {
       "name": "聚丙烯酰胺(-)",
       "category_id": "plastic_pp",
       "region": "-",
@@ -1490,42 +1787,6 @@
       "source_detail": "上游原料价（参考）"
     },
     {
-      "name": "聚丙烯酰胺(顺之邦)",
-      "category_id": "plastic_pp",
-      "region": "顺之邦",
-      "region_kind": "geo",
-      "price": 5000.0,
-      "time_ms": 1798387200000,
-      "source_detail": "上游原料价（参考）"
-    },
-    {
-      "name": "聚丙烯酰胺(河南)",
-      "category_id": "plastic_pp",
-      "region": "河南",
-      "region_kind": "geo",
-      "price": 9700.0,
-      "time_ms": 1798387200000,
-      "source_detail": "上游原料价（参考）"
-    },
-    {
-      "name": "聚丙烯酰胺(国产)",
-      "category_id": "plastic_pp",
-      "region": "国产",
-      "region_kind": "brand",
-      "price": 7500.0,
-      "time_ms": 1798387200000,
-      "source_detail": "上游原料价（参考）"
-    },
-    {
-      "name": "聚丙烯酰胺(国产)",
-      "category_id": "plastic_pp",
-      "region": "国产",
-      "region_kind": "brand",
-      "price": 9500.0,
-      "time_ms": 1798387200000,
-      "source_detail": "上游原料价（参考）"
-    },
-    {
       "name": "聚合氯化铝(-)",
       "category_id": "metal_aluminum",
       "region": "-",
@@ -1535,65 +1796,11 @@
       "source_detail": "上游原料价（参考）"
     },
     {
-      "name": "聚合氯化铝(宝鑫)",
-      "category_id": "metal_aluminum",
-      "region": "宝鑫",
-      "region_kind": "geo",
-      "price": 1100.0,
-      "time_ms": 1798387200000,
-      "source_detail": "上游原料价（参考）"
-    },
-    {
-      "name": "聚合氯化铝铁(河南顺之邦)",
-      "category_id": "metal_iron",
-      "region": "河南顺之邦",
-      "region_kind": "geo",
-      "price": 1000.0,
-      "time_ms": 1798387200000,
-      "source_detail": "上游原料价（参考）"
-    },
-    {
-      "name": "聚合氯化铝铁（PAFC）(河南顺之邦)",
-      "category_id": "metal_iron",
-      "region": "河南顺之邦",
-      "region_kind": "geo",
-      "price": 1000.0,
-      "time_ms": 1798387200000,
-      "source_detail": "上游原料价（参考）"
-    },
-    {
-      "name": "聚乙二醇（PEG）(实建化学)",
-      "category_id": "plastic_pe",
-      "region": "实建化学",
-      "region_kind": "brand",
-      "price": 10600.0,
-      "time_ms": 1798387200000,
-      "source_detail": "上游原料价（参考）"
-    },
-    {
       "name": "磷酸铁锂(-)",
       "category_id": "metal_iron",
       "region": "-",
       "region_kind": "unknown",
       "price": 41200.0,
-      "time_ms": 1798387200000,
-      "source_detail": "上游原料价（参考）"
-    },
-    {
-      "name": "硫酸亚铁(顺之邦)",
-      "category_id": "metal_iron",
-      "region": "顺之邦",
-      "region_kind": "geo",
-      "price": 800.0,
-      "time_ms": 1798387200000,
-      "source_detail": "上游原料价（参考）"
-    },
-    {
-      "name": "硫酸亚铁(赛腾环保)",
-      "category_id": "metal_iron",
-      "region": "赛腾环保",
-      "region_kind": "geo",
-      "price": 1350.0,
       "time_ms": 1798387200000,
       "source_detail": "上游原料价（参考）"
     },
@@ -1643,47 +1850,11 @@
       "source_detail": "上游原料价（参考）"
     },
     {
-      "name": "无水三氯化铝(山东)",
-      "category_id": "metal_aluminum",
-      "region": "山东",
-      "region_kind": "geo",
-      "price": 5700.0,
-      "time_ms": 1798387200000,
-      "source_detail": "上游原料价（参考）"
-    },
-    {
-      "name": "五水硫酸铜(国产)",
-      "category_id": "metal_copper",
-      "region": "国产",
-      "region_kind": "brand",
-      "price": 24000.0,
-      "time_ms": 1798387200000,
-      "source_detail": "上游原料价（参考）"
-    },
-    {
-      "name": "液体无铁硫酸铝(河南商丘)",
-      "category_id": "metal_iron",
-      "region": "河南商丘",
-      "region_kind": "geo",
-      "price": 550.0,
-      "time_ms": 1798387200000,
-      "source_detail": "上游原料价（参考）"
-    },
-    {
       "name": "PVC(山东信发)",
       "category_id": "plastic_pvc",
       "region": "山东信发",
       "region_kind": "geo",
       "price": 5050.0,
-      "time_ms": 1798387200000,
-      "source_detail": "上游原料价（参考）"
-    },
-    {
-      "name": "天然橡胶(海南宝岛)",
-      "category_id": "rubber_tire",
-      "region": "海南宝岛",
-      "region_kind": "geo",
-      "price": 20250.0,
       "time_ms": 1798387200000,
       "source_detail": "上游原料价（参考）"
     },
@@ -1724,33 +1895,6 @@
       "source_detail": "上游原料价（参考）"
     },
     {
-      "name": "聚丙烯酰胺(河南)",
-      "category_id": "plastic_pp",
-      "region": "河南",
-      "region_kind": "geo",
-      "price": 6100.0,
-      "time_ms": 1798300800000,
-      "source_detail": "上游原料价（参考）"
-    },
-    {
-      "name": "聚丙烯酰胺(河南)",
-      "category_id": "plastic_pp",
-      "region": "河南",
-      "region_kind": "geo",
-      "price": 7800.0,
-      "time_ms": 1798300800000,
-      "source_detail": "上游原料价（参考）"
-    },
-    {
-      "name": "聚合氯化铝(顺之邦)",
-      "category_id": "metal_aluminum",
-      "region": "顺之邦",
-      "region_kind": "geo",
-      "price": 1400.0,
-      "time_ms": 1798214400000,
-      "source_detail": "上游原料价（参考）"
-    },
-    {
       "name": "聚合氯化铝(河南巩义)",
       "category_id": "metal_aluminum",
       "region": "河南巩义",
@@ -1765,24 +1909,6 @@
       "region": "河南巩义化工",
       "region_kind": "brand",
       "price": 1170.0,
-      "time_ms": 1798214400000,
-      "source_detail": "上游原料价（参考）"
-    },
-    {
-      "name": "硫酸铝(山东)",
-      "category_id": "metal_aluminum",
-      "region": "山东",
-      "region_kind": "geo",
-      "price": 1880.0,
-      "time_ms": 1798214400000,
-      "source_detail": "上游原料价（参考）"
-    },
-    {
-      "name": "无水三氯化铁(山东)",
-      "category_id": "metal_iron",
-      "region": "山东",
-      "region_kind": "geo",
-      "price": 2700.0,
       "time_ms": 1798214400000,
       "source_detail": "上游原料价（参考）"
     },
@@ -1839,31 +1965,13 @@
       "price": 4580.0,
       "time_ms": 1798041600000,
       "source_detail": "上游原料价（参考）"
-    },
-    {
-      "name": "PC(科思创)",
-      "category_id": "plastic_pc",
-      "region": "科思创",
-      "region_kind": "geo",
-      "price": 18200.0,
-      "time_ms": 1797955200000,
-      "source_detail": "上游原料价（参考）"
-    },
-    {
-      "name": "PC(沙伯基础)",
-      "category_id": "plastic_pc",
-      "region": "沙伯基础",
-      "region_kind": "geo",
-      "price": 15800.0,
-      "time_ms": 1797955200000,
-      "source_detail": "上游原料价（参考）"
     }
   ],
   "logs": [
     {
       "website_name": "曲合网-废金属现货",
       "status": "success",
-      "items_scraped": 1257,
+      "items_scraped": 1269,
       "error_msg": ""
     },
     {
@@ -1899,7 +2007,7 @@
     {
       "website_name": "ZZ91再生网-报价行情动态",
       "status": "success",
-      "items_scraped": 109,
+      "items_scraped": 108,
       "error_msg": ""
     },
     {
