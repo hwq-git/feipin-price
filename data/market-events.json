@@ -1,6 +1,6 @@
 {
   "version": "3.0.0",
-  "generated_at": "2027-01-01T06:21:47.605811+00:00",
+  "generated_at": "2027-01-01T16:32:34.612055+00:00",
   "source": {
     "name": "ZZ91再生网 报价列表（公开元数据）",
     "url": "https://jiage.zz91.com/pc/api_pricelist.html",
@@ -9,40 +9,40 @@
   },
   "meta": {
     "categories_queried": 29,
-    "raw_records": 436,
+    "raw_records": 456,
     "deduplicated": 0,
     "stale_dropped": 2,
     "vip_locked": 0,
     "max_age_days": 3,
     "events": 107,
-    "up": 17,
-    "down": 21,
+    "up": 16,
+    "down": 22,
     "same": 69,
     "geo_regions": 47,
-    "brand_or_other_areas": 21,
+    "brand_or_other_areas": 20,
     "latest_postdate": "2027-01-01",
     "price_locked": true,
     "notice": "仅采集 ZZ91 公开报价元数据（品名/地区/日期/涨跌方向），价格对非会员锁闭；本文件不含价格数字，也不参与基准价计算。"
   },
   "events": [
     {
-      "id": "zz91_1553230",
-      "priceid": 1553230,
-      "category_id": 1369,
-      "category_name": "钢厂废钢报价",
+      "id": "zz91_2725924",
+      "priceid": 2725924,
+      "category_id": 922,
+      "category_name": "废铝企业报价",
       "scope": "recycled",
-      "label": "钢刨花",
+      "label": "易拉罐",
       "spec": "",
-      "area": "广东·河源",
+      "area": "江西保太",
       "region_kind": "geo",
-      "parent_type_name": "钢厂废钢报价",
+      "parent_type_name": "企业报价",
       "postdate": "2027-01-01",
-      "qushi_type": "up",
-      "qushi": 20.0,
-      "qushi_lv": "+1.05%",
-      "qushi_lv_value": 1.05,
-      "unit": "",
-      "title": "01月01日德润(广东·河源)钢厂价格",
+      "qushi_type": "down",
+      "qushi": -100.0,
+      "qushi_lv": "-0.81%",
+      "qushi_lv_value": -0.81,
+      "unit": "元/吨",
+      "title": "01月01日废铝价格(江西保太)",
       "source_type": "api_meta",
       "confidence": 0.9,
       "needs_review": false
@@ -94,8 +94,8 @@
     {
       "id": "zz91_1818871",
       "priceid": 1818871,
-      "category_id": 613,
-      "category_name": "废钢",
+      "category_id": 1358,
+      "category_name": "废旧金属",
       "scope": "recycled",
       "label": "重废合格料(≥6mm)",
       "spec": "≥6mm",
@@ -116,8 +116,8 @@
     {
       "id": "zz91_1818925",
       "priceid": 1818925,
-      "category_id": 613,
-      "category_name": "废钢",
+      "category_id": 1358,
+      "category_name": "废旧金属",
       "scope": "recycled",
       "label": "钢板料(≥6mm)",
       "spec": "≥6mm",
@@ -138,8 +138,8 @@
     {
       "id": "zz91_1818963",
       "priceid": 1818963,
-      "category_id": 613,
-      "category_name": "废钢",
+      "category_id": 1358,
+      "category_name": "废旧金属",
       "scope": "recycled",
       "label": "重废(≥6mm)",
       "spec": "≥6mm",
@@ -160,8 +160,8 @@
     {
       "id": "zz91_1819057",
       "priceid": 1819057,
-      "category_id": 613,
-      "category_name": "废钢",
+      "category_id": 1358,
+      "category_name": "废旧金属",
       "scope": "recycled",
       "label": "重废(6-10mm)",
       "spec": "6-10mm",
@@ -182,8 +182,8 @@
     {
       "id": "zz91_1821130",
       "priceid": 1821130,
-      "category_id": 613,
-      "category_name": "废钢",
+      "category_id": 1358,
+      "category_name": "废旧金属",
       "scope": "recycled",
       "label": "水割渣",
       "spec": "",
@@ -204,8 +204,8 @@
     {
       "id": "zz91_1818932",
       "priceid": 1818932,
-      "category_id": 613,
-      "category_name": "废钢",
+      "category_id": 1358,
+      "category_name": "废旧金属",
       "scope": "recycled",
       "label": "剪切料(2-4mm)",
       "spec": "2-4mm",
@@ -226,8 +226,8 @@
     {
       "id": "zz91_1818968",
       "priceid": 1818968,
-      "category_id": 613,
-      "category_name": "废钢",
+      "category_id": 1358,
+      "category_name": "废旧金属",
       "scope": "recycled",
       "label": "小车(铁轮毂)",
       "spec": "",
@@ -248,8 +248,8 @@
     {
       "id": "zz91_1818962",
       "priceid": 1818962,
-      "category_id": 613,
-      "category_name": "废钢",
+      "category_id": 1358,
+      "category_name": "废旧金属",
       "scope": "recycled",
       "label": "剪切料(2-4mm)",
       "spec": "2-4mm",
@@ -270,8 +270,8 @@
     {
       "id": "zz91_1818840",
       "priceid": 1818840,
-      "category_id": 613,
-      "category_name": "废钢",
+      "category_id": 1358,
+      "category_name": "废旧金属",
       "scope": "recycled",
       "label": "冷轧八角压块",
       "spec": "",
@@ -292,8 +292,8 @@
     {
       "id": "zz91_1819065",
       "priceid": 1819065,
-      "category_id": 613,
-      "category_name": "废钢",
+      "category_id": 1358,
+      "category_name": "废旧金属",
       "scope": "recycled",
       "label": "货车",
       "spec": "",
@@ -314,8 +314,8 @@
     {
       "id": "zz91_1821568",
       "priceid": 1821568,
-      "category_id": 613,
-      "category_name": "废钢",
+      "category_id": 1358,
+      "category_name": "废旧金属",
       "scope": "recycled",
       "label": "二轮/三轮机动车",
       "spec": "",
@@ -336,8 +336,8 @@
     {
       "id": "zz91_1821905",
       "priceid": 1821905,
-      "category_id": 613,
-      "category_name": "废钢",
+      "category_id": 1358,
+      "category_name": "废旧金属",
       "scope": "recycled",
       "label": "钢刨花",
       "spec": "",
@@ -358,8 +358,8 @@
     {
       "id": "zz91_1821570",
       "priceid": 1821570,
-      "category_id": 613,
-      "category_name": "废钢",
+      "category_id": 1358,
+      "category_name": "废旧金属",
       "scope": "recycled",
       "label": "特级破碎料(1.5t/m3)",
       "spec": "1.5t/m3",
@@ -380,8 +380,8 @@
     {
       "id": "zz91_1818969",
       "priceid": 1818969,
-      "category_id": 613,
-      "category_name": "废钢",
+      "category_id": 1358,
+      "category_name": "废旧金属",
       "scope": "recycled",
       "label": "小废(2-4mm)",
       "spec": "2-4mm",
@@ -402,8 +402,8 @@
     {
       "id": "zz91_1818846",
       "priceid": 1818846,
-      "category_id": 613,
-      "category_name": "废钢",
+      "category_id": 1358,
+      "category_name": "废旧金属",
       "scope": "recycled",
       "label": "摩托车架",
       "spec": "",
@@ -424,8 +424,8 @@
     {
       "id": "zz91_1818976",
       "priceid": 1818976,
-      "category_id": 613,
-      "category_name": "废钢",
+      "category_id": 1358,
+      "category_name": "废旧金属",
       "scope": "recycled",
       "label": "重废(≥10mm)",
       "spec": "≥10mm",
@@ -446,8 +446,8 @@
     {
       "id": "zz91_1822333",
       "priceid": 1822333,
-      "category_id": 613,
-      "category_name": "废钢",
+      "category_id": 1358,
+      "category_name": "废旧金属",
       "scope": "recycled",
       "label": "钢板合格料(≥10mm)",
       "spec": "≥10mm",
@@ -468,8 +468,8 @@
     {
       "id": "zz91_1818978",
       "priceid": 1818978,
-      "category_id": 613,
-      "category_name": "废钢",
+      "category_id": 1358,
+      "category_name": "废旧金属",
       "scope": "recycled",
       "label": "直钢筋(Φ≥6mm)",
       "spec": "Φ≥6mm",
@@ -490,8 +490,8 @@
     {
       "id": "zz91_1818847",
       "priceid": 1818847,
-      "category_id": 613,
-      "category_name": "废钢",
+      "category_id": 1358,
+      "category_name": "废旧金属",
       "scope": "recycled",
       "label": "中型车",
       "spec": "",
@@ -554,14 +554,14 @@
       "needs_review": false
     },
     {
-      "id": "zz91_1553211",
-      "priceid": 1553211,
+      "id": "zz91_1553220",
+      "priceid": 1553220,
       "category_id": 1369,
       "category_name": "钢厂废钢报价",
       "scope": "recycled",
-      "label": "钢筋头(≥φ8≤200)",
-      "spec": "≥φ8≤200",
-      "area": "内蒙古·赤峰",
+      "label": "优质碎滚剪料(≥4≤200)",
+      "spec": "≥4≤200",
+      "area": "河北·石家庄",
       "region_kind": "geo",
       "parent_type_name": "钢厂废钢报价",
       "postdate": "2027-01-01",
@@ -570,7 +570,7 @@
       "qushi_lv": "0.0%",
       "qushi_lv_value": 0.0,
       "unit": "",
-      "title": "01月01日建支管业(内蒙古·赤峰)钢厂价格",
+      "title": "01月01日敬业（石家庄）(河北·石家庄)钢厂价格",
       "source_type": "api_meta",
       "confidence": 0.9,
       "needs_review": false
@@ -2491,15 +2491,15 @@
         "region_kind": "geo"
       },
       {
-        "label": "钢刨花",
-        "area": "广东·河源",
-        "category_name": "钢厂废钢报价",
-        "category_id": 1369,
-        "postdate": "2027-01-01",
+        "label": "纯镍废料",
+        "area": "广东",
+        "category_name": "废镍",
+        "category_id": 612,
+        "postdate": "2026-12-31",
         "qushi_type": "up",
         "qushi_lv": "+1.05%",
         "qushi_lv_value": 1.05,
-        "title": "01月01日德润(广东·河源)钢厂价格",
+        "title": "12月31日废镍价格(广东)",
         "region_kind": "geo"
       }
     ],
@@ -2577,6 +2577,18 @@
         "region_kind": "geo"
       },
       {
+        "label": "易拉罐",
+        "area": "江西保太",
+        "category_name": "废铝企业报价",
+        "category_id": 922,
+        "postdate": "2027-01-01",
+        "qushi_type": "down",
+        "qushi_lv": "-0.81%",
+        "qushi_lv_value": -0.81,
+        "title": "01月01日废铝价格(江西保太)",
+        "region_kind": "geo"
+      },
+      {
         "label": "6082白料",
         "area": "江西保太",
         "category_name": "废铝企业报价",
@@ -2611,18 +2623,6 @@
         "qushi_lv_value": -0.44,
         "title": "12月31日成都废铜价格",
         "region_kind": "geo"
-      },
-      {
-        "label": "汽车黑皮",
-        "area": "骆驼集团华南再生",
-        "category_name": "废电瓶企业报价",
-        "category_id": 1482,
-        "postdate": "2026-12-31",
-        "qushi_type": "down",
-        "qushi_lv": "-0.34%",
-        "qushi_lv_value": -0.34,
-        "title": "12月31日骆驼集团华南再生废电瓶企业价格",
-        "region_kind": "brand"
       }
     ],
     "by_region": [
@@ -2785,6 +2785,12 @@
         "down": 0
       },
       {
+        "category_name": "废铝企业报价",
+        "count": 2,
+        "up": 0,
+        "down": 2
+      },
+      {
         "category_name": "再生PET",
         "count": 8,
         "up": 1,
@@ -2793,18 +2799,6 @@
       {
         "category_name": "废电瓶企业报价",
         "count": 5,
-        "up": 0,
-        "down": 1
-      },
-      {
-        "category_name": "钢厂废钢报价",
-        "count": 2,
-        "up": 1,
-        "down": 0
-      },
-      {
-        "category_name": "废铝企业报价",
-        "count": 1,
         "up": 0,
         "down": 1
       },
@@ -2821,7 +2815,7 @@
         "down": 0
       },
       {
-        "category_name": "废钢",
+        "category_name": "废旧金属",
         "count": 19,
         "up": 0,
         "down": 0
@@ -2853,6 +2847,12 @@
       {
         "category_name": "r-PE",
         "count": 2,
+        "up": 0,
+        "down": 0
+      },
+      {
+        "category_name": "钢厂废钢报价",
+        "count": 1,
         "up": 0,
         "down": 0
       },
