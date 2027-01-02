@@ -1,6 +1,6 @@
 {
   "version": "3.0.0",
-  "generated_at": "2027-01-02T05:46:57.019684+00:00",
+  "generated_at": "2027-01-02T15:17:46.248231+00:00",
   "source": {
     "name": "ZZ91再生网 报价列表（公开元数据）",
     "url": "https://jiage.zz91.com/pc/api_pricelist.html",
@@ -14,17 +14,39 @@
     "stale_dropped": 2,
     "vip_locked": 0,
     "max_age_days": 3,
-    "events": 107,
-    "up": 16,
+    "events": 108,
+    "up": 17,
     "down": 22,
     "same": 69,
     "geo_regions": 47,
-    "brand_or_other_areas": 20,
+    "brand_or_other_areas": 21,
     "latest_postdate": "2027-01-02",
     "price_locked": true,
     "notice": "仅采集 ZZ91 公开报价元数据（品名/地区/日期/涨跌方向），价格对非会员锁闭；本文件不含价格数字，也不参与基准价计算。"
   },
   "events": [
+    {
+      "id": "zz91_1553137",
+      "priceid": 1553137,
+      "category_id": 1369,
+      "category_name": "钢厂废钢报价",
+      "scope": "recycled",
+      "label": "特厚重废(≥10≤700×700)",
+      "spec": "≥10≤700×700",
+      "area": "河南·平顶山",
+      "region_kind": "geo",
+      "parent_type_name": "钢厂废钢报价",
+      "postdate": "2027-01-02",
+      "qushi_type": "up",
+      "qushi": 27.0,
+      "qushi_lv": "+1.29%",
+      "qushi_lv_value": 1.29,
+      "unit": "",
+      "title": "01月02日舞钢(河南·平顶山)钢厂价格",
+      "source_type": "api_meta",
+      "confidence": 0.9,
+      "needs_review": false
+    },
     {
       "id": "zz91_1818871",
       "priceid": 1818871,
@@ -2491,15 +2513,15 @@
         "region_kind": "geo"
       },
       {
-        "label": "纯镍废料",
-        "area": "广东",
-        "category_name": "废镍",
-        "category_id": 612,
-        "postdate": "2026-12-31",
+        "label": "特厚重废(≥10≤700×700)",
+        "area": "河南·平顶山",
+        "category_name": "钢厂废钢报价",
+        "category_id": 1369,
+        "postdate": "2027-01-02",
         "qushi_type": "up",
-        "qushi_lv": "+1.05%",
-        "qushi_lv_value": 1.05,
-        "title": "12月31日废镍价格(广东)",
+        "qushi_lv": "+1.29%",
+        "qushi_lv_value": 1.29,
+        "title": "01月02日舞钢(河南·平顶山)钢厂价格",
         "region_kind": "geo"
       }
     ],
@@ -2803,6 +2825,12 @@
         "down": 1
       },
       {
+        "category_name": "钢厂废钢报价",
+        "count": 2,
+        "up": 1,
+        "down": 0
+      },
+      {
         "category_name": "废镍",
         "count": 1,
         "up": 1,
@@ -2851,12 +2879,6 @@
         "down": 0
       },
       {
-        "category_name": "钢厂废钢报价",
-        "count": 1,
-        "up": 0,
-        "down": 0
-      },
-      {
         "category_name": "日废",
         "count": 1,
         "up": 0,
@@ -2874,7 +2896,7 @@
     {
       "website_name": "ZZ91再生网-报价行情动态",
       "status": "success",
-      "events": 107,
+      "events": 108,
       "error_msg": ""
     }
   ]
